@@ -7,9 +7,10 @@
 | Windows 10 or 11 (64-bit) | `Tally-Setup-<version>.exe` |
 | Mac with Apple silicon (M1, M2, M3, M4 or later) | `Tally-<version>-arm64.dmg` |
 | Mac with an Intel processor | `Tally-<version>-x64.dmg` |
-| Linux (64-bit) | `Tally-<version>-x86_64.AppImage` |
 
 Not sure which Mac you have? Open the Apple menu, choose **About This Mac**, and look at **Chip** (Apple silicon) or **Processor** (Intel).
+
+Tally is made for Windows and macOS. Linux builds stopped after 1.6.1.
 
 Tally is a desktop app for revising with multiple-choice quizzes. You sort quizzes into modules, take them as often as you like, and see how your scores move over time: per module, per quiz, per topic and per question.
 
