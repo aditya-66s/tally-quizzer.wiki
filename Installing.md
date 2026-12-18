@@ -41,6 +41,8 @@ If the folder you choose already contains Tally data, for example a folder you c
 
 If the data folder isn't available when Tally starts (an unplugged drive, or a sync that hasn't finished), Tally shows a recovery screen with **Retry**, **Locate folder** and **Choose new location**. It never quietly starts again with an empty database.
 
+To use a different data folder later, choose **Settings → Data → Change data folder**. Pick a folder that already has Tally data (such as one synced from your other computer) and Tally switches to it; pick an empty one and Tally starts new, empty data there. Either way your current data stays where it is, and you can switch back the same way. To take your data with you instead, use **Move data folder**.
+
 Only the path to your data folder is stored outside it, in a small `config.json` in Tally's settings folder. Nothing you create is stored in the installation folder.
 
 ## Updating

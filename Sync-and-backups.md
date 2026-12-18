@@ -26,6 +26,7 @@ You can still move to a new computer by hand: copy the `Tally Data` folder acros
 - Tally backs up `userdata.sqlite` into `backups/` every time it starts, before opening it with a new version, and before deleting a module or quiz, restoring, or moving your data. The latest ten are kept. Every copy is checked with SQLite's `PRAGMA integrity_check`.
 - **Settings → Data → Export my data** saves a complete, consistent copy of your data wherever you choose. Keep one somewhere other than your data folder.
 - **Settings → Data → Restore from file** replaces your data with an exported or backed-up file. Tally checks the file first and backs up your current data before replacing anything.
+- **Settings → Data → Change data folder** switches to another data folder and leaves the current one as it is.
 - **Settings → Data → Move data folder** copies your data to a new folder, verifies the copy, switches to it, and only then removes the old one.
 
 Installing a new version of Tally, or uninstalling it, never touches your data folder.
